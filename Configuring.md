@@ -4,7 +4,7 @@ The Decimals type can be configured in several ways for the needs of the applica
 
 ### setRoundingMode(RoundingMode)
 configures all automatic rounding when no explicit rounding mode is given locally. 
-Uses the pre-defined [Rounding Modes](https://github.com/astridha/Decimal/wiki/Configuring#setroundingmoderoundingmode) 
+Uses the pre-defined [Rounding Modes](/astridha/Decimal/wiki/Rounding#rounding-modes) 
 The default value is RoundingMode.HALF_UP.
 
 ### setMaxDecimalPlaces(Int)
