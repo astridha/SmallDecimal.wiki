@@ -17,7 +17,7 @@ UNNECESSARY
 ``` 
 #### Automatic Rounding
 
-There is an automatic rounding mode, which is per default *HALF_UP* (commercial rounding).  
+There is an automatic rounding mode, which is per default *RoundingMode.HALF_UP* (commercial rounding).  
 This mode can be changed via **Decimal.setRoundingMode(roundingMode: RoundingMode)**.
 ``` kotlin
 Decimal.setRoundingMode(roundingMode: RoundingMode)
