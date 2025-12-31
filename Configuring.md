@@ -3,7 +3,9 @@ The Decimals type can be configured in several ways for the needs of the applica
 ## Configuring Arithmetic Calculations
 
 ### setRoundingMode(RoundingMode)
-configures all automatic rounding when no explicit rounding mode is given locally.
+configures all automatic rounding when no explicit rounding mode is given locally. 
+Uses the pre-defined Rounding modes [text](url) 
+The default value is RoundingMode.HALF_UP.
 
 ### setMaxDecimalPlaces(Int)
 sets the number of decimal places every Decimal will be rounded to automatically.  
