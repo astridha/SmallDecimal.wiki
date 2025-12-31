@@ -1,8 +1,9 @@
 # Decimal type on a 64bit footprint
 
-### A slim Decimal class with small exponents and a predictive footprint.  
+### A slim Decimal class with small exponents and a predictive 64bit footprint.  
 
-KMP Multiplatform, only Common, no platform dependencies (and no restriction to JVM).
+This type is made for KMP Multiplatform, and implemented only in Common.  
+It does not have any platform dependencies (and no restriction to JVM).
 
 
 The Decimal class implements Number and Comparable interfaces, with a 64 Bit footprint.
