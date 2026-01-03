@@ -24,8 +24,8 @@ UNNECESSARY
 | FLOOR         | Round towards negative Infinity (i.e., positive: towards 0; negative: away from 0) |
 | HALF_UP | When half between values, i.e. 5, rounds away from 0 |
 | HALF_DOWN | When half between values, i.e. 5, rounds towards 0 |
-| HALF_EVEN | When half between values, i.e. 5, rounds towards n the next even neighbor. So 2.5 will bevome 2, while 3.5 will become 4 |
-| UNNECESSARY | Rounding should not be necessary, i.e. the value has no more decimal places than desired. If it has, an ArithmeticException will be thrown|
+| HALF_EVEN | When half between values, i.e. 5, rounds towards the next even neighbor.<br>So 2.5 will become 2, while 3.5 will become 4 |
+| UNNECESSARY | Rounding should not be necessary, i.e. the value to round must have no more decimal places than desired one.<br>If it has, an ArithmeticException will be thrown|
 
 
 #### Automatic Rounding
