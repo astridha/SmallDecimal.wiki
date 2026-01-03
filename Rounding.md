@@ -15,6 +15,18 @@ HALF_EVEN,
 UNNECESSARY
 }
 ``` 
+
+| Rounding Mode | Explanation |
+|---------------|-------------|
+| UP            | Rounds away from 0 (positiove or negative) |
+| DOWN          | Rounds towards 0 (positive or negative) |
+| CEILING       | Round towards positive Infinity (i.e., pos: away from 0; neg: towards 0) |
+| FLOOR         | Round towards negative Infinity (i.e., pos: towards 0; neg: away from 0) |
+| HALF_UP | When half between values, i.e. 5, rounds away from 0 |
+| HALF_DOWN | When half between values, i.e. 5, rounds towards 0 |
+| HALF_EVEN | When half between values, i.e. 5, rounds towards n the next even neighbor. So 2.5 will bevome 2, while 3.5 will become 4 |
+
+
 #### Automatic Rounding
 
 There is an automatic rounding mode, which is per default *RoundingMode.HALF_UP* (commercial rounding).  
@@ -24,14 +36,14 @@ Decimal.setRoundingMode(roundingMode: RoundingMode)
 
 Decimal.getRoundingMode(): RoundingMode
 ```
-The automatic rounding mode is used when a Decimal must be rounded because it would otherwise too many decimal places. 
+The automatic rounding mode is used when a Decimal must be rounded because it would otherwise contain too many decimal places. 
 This might occur when a numeric String is parsed, or a calculation took place, and the resulting decimal places are more than desired (see [text](url) or more than 15
 
 #### How to use
 
 The rounding modes can be used in SetScale:
 ``` kotlin
-setScale(desiredprecision: Int, rounding: RoundingMode = autoRoundingMode): Decimal
+setScale(desiredDecimalPlaces: Int, rounding: RoundingMode = autoRoundingMode): Decimal
 ```
 
 Furthermore, there are four standard rounding functions that round to whole values (no decimal places):
