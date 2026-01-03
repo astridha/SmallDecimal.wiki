@@ -18,13 +18,14 @@ UNNECESSARY
 
 | Rounding Mode | Explanation |
 |---------------|-------------|
-| UP            | Rounds away from 0 (positiove or negative) |
+| UP            | Rounds away from 0 (positive or negative) |
 | DOWN          | Rounds towards 0 (positive or negative) |
-| CEILING       | Round towards positive Infinity (i.e., pos: away from 0; neg: towards 0) |
-| FLOOR         | Round towards negative Infinity (i.e., pos: towards 0; neg: away from 0) |
+| CEILING       | Round towards positive Infinity (i.e., positive: away from 0; negative: towards 0) |
+| FLOOR         | Round towards negative Infinity (i.e., positive: towards 0; negative: away from 0) |
 | HALF_UP | When half between values, i.e. 5, rounds away from 0 |
 | HALF_DOWN | When half between values, i.e. 5, rounds towards 0 |
 | HALF_EVEN | When half between values, i.e. 5, rounds towards n the next even neighbor. So 2.5 will bevome 2, while 3.5 will become 4 |
+| UNNECESSARY | Rounding should not be necessary, i.e. the value has no more decimal places than desired. If it has, an ArithmeticException will be thrown|
 
 
 #### Automatic Rounding
