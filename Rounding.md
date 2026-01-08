@@ -31,11 +31,11 @@ UNNECESSARY
 #### Automatic Rounding
 
 There is an automatic rounding mode, which is per default *RoundingMode.HALF_UP* (commercial rounding).  
-This mode can be changed via **Decimal.setRoundingMode(roundingMode: RoundingMode)**.
+This mode can be changed via **Decimal.setRoundingMode(roundingMode: Decimal.RoundingMode)**.
 ``` kotlin
-Decimal.setRoundingMode(roundingMode: RoundingMode)
+Decimal.setRoundingMode(roundingMode: Decimal.RoundingMode)
 
-Decimal.getRoundingMode(): RoundingMode
+Decimal.getRoundingMode(): Decimal.RoundingMode
 ```
 The automatic rounding mode is used when a Decimal must be rounded because it would otherwise contain too many decimal places. 
 This might occur when a numeric String is parsed, or a calculation took place, and the resulting decimal places are more than desired (see [text](url) or more than 15
@@ -44,7 +44,7 @@ This might occur when a numeric String is parsed, or a calculation took place, a
 
 The rounding modes can be used in SetScale:
 ``` kotlin
-setScale(desiredDecimalPlaces: Int, rounding: RoundingMode = autoRoundingMode): Decimal
+setScale(desiredDecimalPlaces: Int, rounding: Decimal.RoundingMode = autoRoundingMode): Decimal
 ```
 
 Furthermore, there are four standard rounding functions that round to whole values (no decimal places):
