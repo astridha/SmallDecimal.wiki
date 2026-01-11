@@ -1,4 +1,4 @@
-The Decimals type can be configured in several ways for the needs of the application.
+The **Decimal** type can be configured in several ways for the needs of the application.
 
 ## Configuring Arithmetic Calculations
 
