@@ -101,7 +101,7 @@ round(): Decimal  // RoundingMode.HALF_EVEN
 
 ### Import
 ``` kotlin
-import io.github.astridha.decimal.*
+import io.github.astridha.smalldecimal.*
 ```
 
 #### Usage (not yet active!)
@@ -110,7 +110,7 @@ Use maven dependency:
 ```xml
 <dependency>
     <groupId>io.github.astridha</groupId>
-    <artifactId>decimal</artifactId>
+    <artifactId>smalldecimal</artifactId>
     <version>1.0.0</version>
 </dependency>
 ```
