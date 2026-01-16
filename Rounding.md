@@ -1,4 +1,12 @@
 
+#### Rounding to decimal places
+
+The **Decimal** type supports up to 15 decimal places.  
+But probably a lower number of them are useful for the application. The less decimal places are used, the bigger can the Decimal value grow.
+One of several roundig modes will be used to round the value to the desired maximum decimal places.
+
+When the application starts, the **Decimal** behavior should be configured to appropriate decimal places for its purpose, as well as the preferred rounding mode.
+
 #### Rounding Modes
 
 There are similar eight rounding modes as in BigDecimal:
@@ -30,7 +38,7 @@ UNNECESSARY
 
 #### Automatic Rounding
 
-There is an automatic rounding mode, which is per default *RoundingMode.HALF_UP* (commercial rounding).  
+There is also an automatic rounding mode, which is per default *RoundingMode.HALF_UP* (commercial rounding).  
 This mode can be changed via **Decimal.setRoundingMode(roundingMode: Decimal.RoundingMode)**.
 ``` kotlin
 Decimal.setRoundingMode(roundingMode: Decimal.RoundingMode)
