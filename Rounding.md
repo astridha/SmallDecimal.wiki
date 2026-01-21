@@ -52,7 +52,7 @@ This might occur when a numeric String is parsed, or a calculation took place, a
 
 The rounding modes can be used in SetScale:
 ``` kotlin
-setScale(desiredDecimalPlaces: Int, rounding: Decimal.RoundingMode = autoRoundingMode): Decimal
+setScale(desiredDecimalPlaces: Int, rounding: Decimal.RoundingMode = autoRoundingConfig.roundingMode): Decimal
 ```
 
 Furthermore, there are four standard rounding functions that round to whole values (no decimal places):
