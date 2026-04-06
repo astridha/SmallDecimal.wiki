@@ -2,12 +2,12 @@ The **Decimal** type can be configured in several ways for the needs of the appl
 
 ## Configuring Arithmetic Calculations
 
-### setRoundingMode(RoundingMode)
+### initRoundingMode(RoundingMode)
 configures all automatic rounding when no explicit rounding mode is given locally. 
 Uses the pre-defined [Rounding Modes](/astridha/Decimal/wiki/Rounding#rounding-modes) 
 The default value is RoundingMode.HALF_UP.
 
-### setMaxDecimalPlaces(Int)
+### initMaxDecimalPlaces(Int)
 sets the number of decimal places every Decimal will be rounded to automatically.  
 The supported range is from 0 to 15.   
 15 is the default value and the maximum supported decimal places.  
@@ -18,6 +18,11 @@ The supported range is from 0 to 15.
 configures whether ArithmeticExceptions are thrown when NaN, overflows etc. occur.
 
 ## Configuring Output
+How the Decimal will be formatted to with **toString()**.
+
+This must be configured via **initLocale()**.
+
+If not, al Decimals will be outpot with grouping (thousands) separator as Comma, decimal separator as dot, and 0 decimal places (the maximum).
 
 ### setMinDecimals(Int)
 sets the number of minimum decimal places the Decimal will be formatted to with **toString()**.  
