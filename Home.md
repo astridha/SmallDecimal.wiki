@@ -104,13 +104,13 @@ Dependencies in build.gradle.kts:
 ``` kotlin
 dependencies {
 // ...
-implementation("io.github.astridha:smalldecimal:0.5.0")
+implementation("io.github.astridha:decimal:0.5.0")
 }
 ```
 
 Import in source files:
 ``` kotlin
-import io.github.astridha.smalldecimal.*
+import io.github.astridha.decimal.*
 ```
 
 
